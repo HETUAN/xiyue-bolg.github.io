@@ -41,6 +41,7 @@ hexo server
 ## 4. 发布推送
 ```
 hexo deploy
+hexo publish
 
 git add .
 git commit -m '随便写，可以是今天日期'
