@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>http://www.20240731.xyz/post/6232561b.html</loc>
+    
+    <lastmod>2025-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.20240731.xyz/post/cb29b468.html</loc>
+    
+    <lastmod>2025-12-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.20240731.xyz/post/7050c93f.html</loc>
     
     <lastmod>2025-10-25</lastmod>
@@ -85,7 +103,7 @@
 
   <url>
     <loc>http://www.20240731.xyz/</loc>
-    <lastmod>2025-10-25</lastmod>
+    <lastmod>2025-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -93,14 +111,14 @@
   
   <url>
     <loc>http://www.20240731.xyz/tags/hello/</loc>
-    <lastmod>2025-10-25</lastmod>
+    <lastmod>2025-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>http://www.20240731.xyz/tags/%E8%AF%97%E8%AF%8D/</loc>
-    <lastmod>2025-10-25</lastmod>
+    <lastmod>2025-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -109,14 +127,14 @@
   
   <url>
     <loc>http://www.20240731.xyz/categories/%E7%94%9F%E6%B4%BB/</loc>
-    <lastmod>2025-10-25</lastmod>
+    <lastmod>2025-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>http://www.20240731.xyz/categories/%E8%AF%97%E8%AF%8D/</loc>
-    <lastmod>2025-10-25</lastmod>
+    <lastmod>2025-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
