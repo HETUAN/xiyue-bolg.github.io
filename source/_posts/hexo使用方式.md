@@ -48,3 +48,5 @@ git commit -m '随便写，可以是今天日期'
 git push -u origin master
 
 ```
+
+vscode 的 终端git add . 添加的文件不全，用别的终端
